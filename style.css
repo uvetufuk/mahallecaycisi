@@ -1,0 +1,22 @@
+:root { --bg: #FBF3E4; --ink: #2A1C15; --muted: #6B5444; --accent: #B8432E; --card: #FFFFFF; --line: #E7D6BC; }
+@media (prefers-color-scheme: dark) { :root { --bg: #1E1511; --ink: #F5E9D8; --muted: #C9B49E; --accent: #F08A5D; --card: #2A1E18; --line: #4A372B; } }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif; }
+main { max-width: 760px; margin: 0 auto; padding: 28px 20px 60px; }
+header { display: flex; align-items: center; gap: 12px; margin-bottom: 8px; }
+header .logo { width: 48px; height: 48px; border-radius: 12px; background: var(--accent); display: grid; place-items: center; font-size: 26px; }
+header a { color: var(--ink); text-decoration: none; font-weight: 800; font-size: 20px; }
+h1 { font-size: 28px; margin: 18px 0 4px; }
+h2 { font-size: 20px; margin: 28px 0 8px; }
+h3 { font-size: 17px; margin: 18px 0 6px; }
+p, li { color: var(--ink); }
+.muted { color: var(--muted); font-size: 14px; }
+a { color: var(--accent); }
+.box { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 14px 16px; margin: 14px 0; }
+.lang { display: flex; gap: 10px; margin: 10px 0 0; }
+.lang a { padding: 4px 12px; border: 1px solid var(--line); border-radius: 999px; text-decoration: none; background: var(--card); }
+table { width: 100%; border-collapse: collapse; margin: 8px 0; font-size: 15px; }
+th, td { text-align: left; vertical-align: top; padding: 8px; border-bottom: 1px solid var(--line); }
+hr { border: 0; border-top: 1px solid var(--line); margin: 40px 0; }
+footer { margin-top: 40px; font-size: 14px; color: var(--muted); }
+footer a { margin-right: 14px; }
